@@ -1,0 +1,12 @@
+{
+  "cmake.sourceDirectory": "D:/NASTP/flutter/dstp-nimbus-weather-app-main (2)/dstp-nimbus-weather-app-main/windows",
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
+}
